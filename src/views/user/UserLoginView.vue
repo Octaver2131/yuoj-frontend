@@ -52,7 +52,8 @@ const handleSubmit = async () => {
   const res = await UserControllerService.userLoginUsingPost(form);
   // 登录成功，跳转到主页
   if (res.code === 0) {
-    await store.dispatch("user/getLoginUser");
+    // 登录成功后直接更新用户信息，而不是重新获取
+    store.commit("user/updateUser", res.data);
     router.push({
       path: "/",
       replace: true,
