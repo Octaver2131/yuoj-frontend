@@ -4,7 +4,7 @@
 /* eslint-disable */
 
 export type JudgeInfo = {
-    massage?: string;
     memory?: number;
+    message?: string;
     time?: number;
 };

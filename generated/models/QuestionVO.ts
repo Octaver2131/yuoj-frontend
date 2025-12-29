@@ -17,6 +17,7 @@ export type QuestionVO = {
     tags?: Array<string>;
     thumbNum?: number;
     title?: string;
+    updateTime?: string;
     userId?: number;
     userVO?: UserVO;
 };
