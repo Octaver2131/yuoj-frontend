@@ -66,13 +66,6 @@ router.afterEach((to, from, failure) => {
 
 console.log();
 
-setTimeout(() => {
-  store.dispatch("user/getLoginUser", {
-    userName: "Octaver",
-    userRole: ACCESS_ENUM.ADMIN,
-  });
-}, 3000);
-
 const doMenuClick = (key: string) => {
   router.push({
     path: key,
