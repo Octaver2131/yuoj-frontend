@@ -42,11 +42,7 @@
       <a-col :md="16">
         <a-form :model="form" layout="inline">
           <a-form-item field="title" label="编程语言" style="min-width: 240px">
-            <a-select
-              v-model="form.language"
-              :style="{ width: '100%' }"
-              placeholder="请选择编程语言"
-            >
+            <a-select v-model="form.language" :style="{ width: '100%' }">
               <a-option>cpp</a-option>
               <a-option>java</a-option>
               <a-option>go</a-option>
@@ -101,7 +97,7 @@ const loadData = async () => {
 };
 
 const form = ref<QuestionSubmitAddRequest>({
-  language: "cpp",
+  language: "java",
   code: "",
 });
 

@@ -8,9 +8,10 @@
         <router-view />
       </a-layout-content>
       <a-layout-footer class="footer">
-        <a href="https://github.com/Octaver2131" target="_blank">
-          关于 Octaver
-        </a>
+        <icon-github />
+        <a-link href="https://github.com/Octaver2131" target="_blank">
+          Octaver
+        </a-link>
       </a-layout-footer>
     </a-layout>
   </div>
@@ -39,6 +40,7 @@
   left: 0;
   right: 0;
   text-align: center;
+  z-index: 999;
 }
 </style>
 <script>
