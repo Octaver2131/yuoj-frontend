@@ -13,6 +13,7 @@ import highlight from "@bytemd/plugin-highlight";
 import math from "@bytemd/plugin-math";
 import { Editor, Viewer } from "@bytemd/vue-next";
 import { ref, withDefaults, defineProps } from "vue";
+import "katex/dist/katex.css";
 
 const plugins = [
   gfm(),
