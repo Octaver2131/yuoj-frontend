@@ -65,15 +65,15 @@
 
 <script setup lang="ts">
 import { onMounted, ref, withDefaults, defineProps } from "vue";
-import {
-  QuestionControllerService,
-  QuestionSubmitAddRequest,
-  QuestionSubmitControllerService,
-  QuestionVO,
-} from "../../../generated";
+
 import message from "@arco-design/web-vue/es/message";
 import CodeEditor from "@/components/CodeEditor.vue";
 import MdViewer from "@/components/MdViewer.vue";
+import {
+  QuestionControllerService,
+  QuestionSubmitAddRequest,
+  QuestionVO,
+} from "../../../generated";
 
 interface Props {
   id: string;
@@ -108,7 +108,7 @@ const doSubmit = async () => {
   if (!question.value?.id) {
     return;
   }
-  const res = await QuestionSubmitControllerService.doQuestionSubmitUsingPost({
+  const res = await QuestionControllerService.doQuestionSubmitUsingPost({
     ...form.value,
     questionId: question.value.id,
   });
