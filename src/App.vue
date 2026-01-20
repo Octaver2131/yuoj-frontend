@@ -25,6 +25,7 @@ const route = useRoute();
  */
 const doInit = () => {
   console.log("hello 欢迎来到我的项目");
+  document.title = "欧可可 OJ";
 };
 
 onMounted(() => {
