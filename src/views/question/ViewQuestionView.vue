@@ -34,7 +34,11 @@
           </a-tab-pane>
           <a-tab-pane key="comment" title="评论" disabled> </a-tab-pane>
           <a-tab-pane key="answer" title="答案">
-            成为大会员查看答案
+            <div style="text-align: center; width: 100%; margin-top: 120px">
+              <a-tooltip mini content="欸嘿" position="bottom">
+                <span>成为大会员查看答案</span>
+              </a-tooltip>
+            </div>
             {{ (question && question.answer) || "" }}
           </a-tab-pane>
         </a-tabs>
@@ -43,9 +47,9 @@
         <a-form :model="form" layout="inline">
           <a-form-item field="title" label="编程语言" style="min-width: 240px">
             <a-select v-model="form.language" :style="{ width: '100%' }">
-              <a-option>cpp</a-option>
+              <a-option disabled>cpp</a-option>
               <a-option>java</a-option>
-              <a-option>go</a-option>
+              <a-option disabled>go</a-option>
             </a-select>
           </a-form-item>
         </a-form>
@@ -65,7 +69,6 @@
 
 <script setup lang="ts">
 import { onMounted, ref, withDefaults, defineProps } from "vue";
-
 import message from "@arco-design/web-vue/es/message";
 import CodeEditor from "@/components/CodeEditor.vue";
 import MdViewer from "@/components/MdViewer.vue";
